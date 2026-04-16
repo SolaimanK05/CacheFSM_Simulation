@@ -100,8 +100,8 @@ Running these three commands exercises every state in the FSM at least once.
 
 ## Contributors
 
-| Name | Student ID |
-|---|---|
-| S. M. Solaiamn Kalam | 230041254 |
-| Samman Rahin | 230041260 |
-| Mahmudul Hassan | 230041230 |
+| Name |
+|---|
+| S. M. Solaiamn Kalam |
+| Samman Rahin |
+| Mahmudul Hassan |
